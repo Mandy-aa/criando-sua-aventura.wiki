@@ -1,0 +1,1 @@
+![file:///tmp/guest-q2nnjt/Downloads/cenario-passo0.png](file:///tmp/guest-q2nnjt/Downloads/cenario-passo0.png)
